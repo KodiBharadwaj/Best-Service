@@ -1,0 +1,9 @@
+spring:
+  profiles:
+    active: ${PROFILE:postgres}
+  application:
+    name:
+      bestservice-apigateway
+
+jwt:
+  secret: ekhfjulewfsuydg342fhdarewugafhs69auffaaaaaasegr4g7efesdaf
